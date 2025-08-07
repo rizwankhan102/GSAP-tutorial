@@ -1,0 +1,223 @@
+@font-face {
+  font-family: mamo;
+  src: url(./Poppins-Bold.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+/* header */
+header {
+  display: flex;
+  line-height: 10px;
+  justify-content: space-between;
+  padding: 15px 15px;
+  position: relative;
+  font-family: mamo;
+  align-items: center;
+  /* flex-wrap: wrap;    */
+}
+header > nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+nav > ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+nav > ul > li > a {
+  text-decoration: none;
+  color: black;
+  /* font-weight: bold; */
+  font-size: 20px;
+}
+nav > button {
+  padding: 10px 10px;
+  font-size: 15px;
+  /* font-weight: bold; */
+  border-radius: 5px;
+  background-color: transparent;
+  font-family: mamo;
+}
+
+/* home section */
+.home-section {
+  margin-top: 3%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-inline: 50px;
+}
+
+#home-para {
+  width: 55%;
+  height: 100%;
+}
+#home-head-p {
+  font-size: 4rem;
+  font-family: mamo;
+  /* text-wrap: wrap; */
+  flex-wrap: wrap;
+  line-height: 1.2;
+}
+#home-p {
+  /* width: 85%; */
+  margin: 25px 0px;
+  font-size: 20px;
+  font-family: mamo;
+}
+#home-btn {
+  background-color: black;
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px 13px;
+  font-size: 20px;
+  font-family: mamo;
+  border: none;
+}
+
+#home-img {
+  width: 40%;
+  /* position: relative; */
+}
+#home-img > img {
+  /* position: absolute; */
+  /* right: 0; */
+  height: 80%;
+  width: 100%;
+}
+
+/* web icos section */
+.web-icon {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 4%;
+  flex-wrap: wrap;
+}
+.web-icon > img {
+  height: 120px;
+}
+
+/* services section */
+
+.service-title {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 3%;
+  gap: 20px;
+  padding-inline: 65px;
+}
+.service-title > h2 {
+  background-color: #73f92b;
+  padding: 15px 15px;
+  border-radius: 10px;
+  font-family: mamo;
+  font-size: 30px;
+  font-weight: 500;
+}
+.service-title > p {
+  width: 60%;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: mamo;
+}
+.service-container {
+  height: 86%;
+  width: 100%;
+  /* padding: 40px 120px; */
+  padding: 4% 6%;
+  display: flex;
+  justify-content: space-between;
+  /* justify-content:center; */
+  flex-wrap: wrap;
+  gap: 50px;
+}
+.service-child1,
+.service-child2,
+.service-child3,
+.service-child4 {
+  flex-shrink: 0;
+  height: 250px;
+  width: 40%;
+  border: 4px solid;
+  /* margin-top: 20px; */
+  border-radius: 20px;
+  /* background-color: red; */
+  padding: 3%;
+  box-shadow: 0px 10px 0px black;
+}
+
+.service-child1,
+.service-child4 {
+}
+.child-p1,
+.child-p4 {
+  background-color: #73f92b;
+  font-family: mamo;
+  font-size: larger;
+  width: 80%;
+}
+.service-child2,
+.service-child3 {
+  background-color: black;
+
+}
+.ser-grandChild1,
+.ser-grandChild2,
+.ser-grandChild3,
+.ser-grandChild4{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 50%;
+}
+.child-p2,
+.child-p3 {
+  background-color: black;
+  background-color: #fff;
+  font-family: mamo;
+  font-size: larger;
+  width: 80%;
+
+}
+
+.service-child2 i,
+.service-child3 i {
+  border: 1px solid;
+  width: 50px;
+  background-color: #fff;
+  /* padding: 1%; */
+  border-radius: 50%;
+  font-size: larger;
+  font-weight: 800;
+  padding: 1.4;
+
+}
+
+.service-child1 i,
+.service-child4 i {
+  border: 1px solid;
+  width: 50px;
+  background-color: black;
+  border-radius: 50%;
+  font-size: larger;
+  font-weight: 800;
+  padding: 1.4;
+  color: #fff;
+}
+.learn-btn {
+  width: 50%;
+  padding: 1.5%;
+}
